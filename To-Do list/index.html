@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+    <link referrerpolicy="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <h1>Lista de Tarefas</h1>
+        <p id="contador" class="contador" aria-live="polite"></p>
+
+        <form id="form" class="form">
+            <label for="entrada" class="apenas-leitor-tela">Nova tarefa</label>
+            <input id="entrada" type="text" placeholder="Adicionar nova tarefa" autocomplete="off" required>
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <div class="filtros" role="group" aria-label="Filtrar tarefas">
+            <button class="filtro" data-filtro="todas">Todas</button>
+            <button class="filtro" data-filtro="pendentes">Pendentes</button>
+            <button class="filtro" data-filtro="concluidas">Concluídas</button>
+        </div>
+
+        <ul id="lista" class="lista"></ul>
+
+        <button id="limpar" class="limpar" type="button">Limpar tarefas concluídas</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
